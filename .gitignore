@@ -1,0 +1,31 @@
+# Dataset (too large)
+data/
+D184MB.zip
+
+# Reference PDFs (not our work)
+Big Data Frameworks.pdf
+CSL7110_Assignment_1.pdf
+
+# Temp/debug files
+temp.txt
+q10_output.txt
+q10_stderr.log
+
+# Spark debug/intermediate outputs
+spark/q10_output*.txt
+spark/q10_output2.txt
+spark/q10_output3.txt
+spark/q10_stderr*.log
+spark/q11_output.txt
+spark/q11_stderr.log
+spark/q12_output.txt
+spark/q12_stderr.log
+spark/all_output.txt
+spark/all_stderr.log
+spark/test_stderr.log
+spark/test2_err.log
+
+# Superseded standalone scripts
+spark/q10_metadata_extraction.py
+spark/q11_tfidf_similarity.py
+spark/q12_author_influence.py
